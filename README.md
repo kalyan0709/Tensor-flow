@@ -61,6 +61,21 @@ This repository follows a structured learning path through the TensorFlow and de
 
 ---
 
+## ☁️ Run on Google Colab (Free GPU!)
+
+You can run these notebooks directly in **Google Colab** — no local setup required. Colab provides free access to GPUs, which is great for training deep learning models faster.
+
+> ⚠️ GPU availability is subject to demand and usage limits.
+
+**Steps:**
+1. Open any `.ipynb` file in [Google Colab](https://colab.research.google.com/)
+2. Go to **Runtime** → **Change runtime type**
+3. Select your preferred hardware accelerator (e.g., **T4 GPU**)
+
+![Google Colab Runtime Settings](images/colab-gpu.png)
+
+---
+
 ## 🎯 Key Takeaways
 
 - **End-to-end deep learning workflows** using TensorFlow and Keras
