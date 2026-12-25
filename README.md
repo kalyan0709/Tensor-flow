@@ -72,8 +72,6 @@ You can run these notebooks directly in **Google Colab** — no local setup requ
 2. Go to **Runtime** → **Change runtime type**
 3. Select your preferred hardware accelerator (e.g., **T4 GPU**)
 
-![Google Colab Runtime Settings](images/colab-gpu.png)
-
 ---
 
 ## 🎯 Key Takeaways
