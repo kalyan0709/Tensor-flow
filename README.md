@@ -84,9 +84,14 @@ You can run these notebooks directly in **Google Colab** — no local setup requ
 
 ---
 
-## 👤 Author
+## 👤 Credits
 
-This project is maintained by [your-name]. Feel free to connect or reach out!
+This project is based on the **TensorFlow for Deep Learning** course by [Daniel Bourke (mrdbourke)](https://github.com/mrdbourke/tensorflow-deep-learning).  
+All credit for the original curriculum, notebooks, and learning path goes to the author.
+
+> 🔗 Original course repository: [https://github.com/mrdbourke/tensorflow-deep-learning](https://github.com/mrdbourke/tensorflow-deep-learning)
+
+This repo contains my personal notes, modifications, and completed exercises while following the course.
 
 ---
 
